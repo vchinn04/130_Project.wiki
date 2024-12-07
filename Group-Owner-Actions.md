@@ -27,9 +27,9 @@ Group owners can use the AI-powered team generation feature to organize members 
 - Member preferences
 - Submitted prompt responses
 - Skills and compatibility
-3. Review the generated team structure and make manual adjustments if needed 
 ![1733552511781](image/Group-Owner-Actions/1733552511781.png)
-
+3. Review the generated team structure and make manual adjustments if needed 
+![1733552799566](image/Group-Owner-Actions/1733552799566.png)
 ---
 
 
