@@ -11,7 +11,6 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 3. Enter the **Group ID** or **Invitation Code** shared by the group owner.
 4. Confirm your action, and you will be added to the group.  
    - Once joined, you can view group details, active tasks, and members.  
-![1733552253393](image/Group-Member-Actions/1733552253393.png)
 ![1733552263526](image/Group-Member-Actions/1733552263526.png)
 ---
 
@@ -32,7 +31,6 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 ### **Create a New Group (Become an Owner)**
 
 1. Members can also create their own groups and become owners. See [Group Owner Actions](./Group-Owner-Actions.md) for detailed instructions on creating and managing groups.  
-![1733552023960](image/Group-Member-Actions/1733552023960.png)
 ![1733552036418](image/Group-Member-Actions/1733552036418.png)
 ---
 
@@ -45,7 +43,6 @@ Prompts are used to gather team preferences, opinions, or specific task-related 
 3. Fill in the required fields for the prompt, such as multiple-choice answers, text responses, or ratings.
 4. Submit your response by clicking **Submit** or **Save**.  
 - Your response will be stored for group decision-making or team adjustments.  
-![1733552050576](image/Group-Member-Actions/1733552050576.png)
 ![1733552061173](image/Group-Member-Actions/1733552061173.png)
 ---
 
