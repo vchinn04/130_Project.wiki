@@ -11,8 +11,8 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 3. Enter the **Group ID** or **Invitation Code** shared by the group owner.
 4. Confirm your action, and you will be added to the group.  
    - Once joined, you can view group details, active tasks, and members.  
-   **Placeholder image:**  
-
+![1733552253393](image/Group-Member-Actions/1733552253393.png)
+![1733552263526](image/Group-Member-Actions/1733552263526.png)
 ---
 
 ### **Message in Chat Feature**
