@@ -56,6 +56,6 @@ Prompts are used to gather team preferences, opinions, or specific task-related 
 
 For detailed actions a group owner can perform, refer to the [Group Owner Actions](./Group-Owner-Actions.md) page.
 
-**[Last: Sign up and Sign in](./Sign-up-and-Sign-in.md)**
+**[Last: Sign up and Sign in](./Sign-up-and-Sign-in)**
 
-**[Next: Group Owner Actions](./Group-Owner-Actions.md)**
+**[Next: Group Owner Actions](./Group-Owner-Actions)**

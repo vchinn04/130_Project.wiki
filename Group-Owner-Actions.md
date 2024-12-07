@@ -41,6 +41,6 @@ Group owners can use the AI-powered team generation feature to organize members 
 
 For general member actions, refer to the [Group Member Actions](./Group-Member-Actions.md) page.
 
-**[Last: Group Member Actions](./Group-Member-Actions.md)**
+**[Last: Group Member Actions](./Group-Member-Actions)**
 
-**[Next: Other Notes](./Other-Notes.md)**
+**[Next: Other Notes](./Other-Notes)**

@@ -93,6 +93,6 @@ For further assistance, refer to the project's GitHub repository or open an issu
 - [AWS CLI Configuration Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html)
 - [pnpm Documentation](https://pnpm.io/)
 
-**[Last: Home](./Home.md)**
+**[Last: Home](./Home)**
 
-**[Next: Sign up and Sign in](./Sign-up-and-Sign-in.md)**
+**[Next: Sign up and Sign in](./Sign-up-and-Sign-in)**

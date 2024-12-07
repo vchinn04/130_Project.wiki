@@ -20,4 +20,4 @@ To begin, follow the [Setup and Installation](./Setup-and-Installation.md) guide
 
 For troubleshooting or further support, please refer to the [Other Notes](./Other-Notes.md) section or raise an issue in the repository.
 
-**[Next: Setup and Installation](./Setup-and-Installation.md)**
+**[Next: Setup and Installation](./Setup-and-Installation)**

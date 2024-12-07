@@ -16,4 +16,4 @@
 
 Keep an eye on updates in the repository for upcoming features.
 
-**[Last: Group Owner Actions](./Group-Owner-Actions.md)**
+**[Last: Group Owner Actions](./Group-Owner-Actions)**
