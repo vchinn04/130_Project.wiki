@@ -1,3 +1,4 @@
+
 # Setup and Installation
 
 ### Prerequisites
@@ -5,8 +6,21 @@
 Before setting up Match.AI, ensure the following are installed and configured:
 
 - **Node.js** (v16 or higher)
-- **pnpm** (preferred package manager)
-- **AWS CLI** with valid credentials configured locally
+- **pnpm** (preferred package manager, installed via Homebrew)
+- **AWS CLI**, **SST CLI**, and **AWS SDK** installed via Homebrew
+
+To install the required tools using Homebrew:  
+```bash
+brew install pnpm
+brew install awscli
+brew install sst
+brew install aws-sdk
+```
+
+Ensure AWS CLI credentials are configured locally by running:  
+```bash
+aws configure
+```
 
 ---
 
@@ -14,12 +28,16 @@ Before setting up Match.AI, ensure the following are installed and configured:
 
 1. **Clone the Repository**  
    Clone the Match.AI repository from GitHub:  
-   `git clone <repository-url>`  
-   `cd <repository-directory>`
+   ```bash
+   git clone https://github.com/vchinn04/130_Project.git
+   cd 130_Project
+   ```
 
 2. **Install Dependencies**  
    Use `pnpm` to install the required packages:  
-   `pnpm install`
+   ```bash
+   pnpm install
+   ```
 
 3. **Set Up Environment Variables**  
    - Locate the `.env.example` file in the root directory.  
@@ -33,18 +51,22 @@ Before setting up Match.AI, ensure the following are installed and configured:
 
 4. **Run the Application Locally**  
    Start the development server using the following command:  
-   `pnpm dev`  
+   ```bash
+   pnpm dlx sst dev --print-logs
+   ```
    The application will be accessible at `http://localhost:3000`.
 
 ---
 
-### Deployment (Optional)
+### Deployment
 
-To deploy Match.AI, use the **SST CLI** to set up resources in AWS:
+To deploy Match.AI to AWS, use the **SST CLI**:
 
 1. **Deploy to AWS**  
    Run the deployment command:  
-   `pnpm deploy`  
+   ```bash
+   pnpm dlx sst deploy
+   ```
    This command provisions all required AWS resources, such as DynamoDB tables and S3 buckets, and links them with the application.
 
 2. **Production Environment**  
@@ -57,7 +79,9 @@ To deploy Match.AI, use the **SST CLI** to set up resources in AWS:
 - If the development server fails to start, verify that all environment variables are set correctly.
 - Ensure AWS CLI credentials are properly configured for deployment.
 - Use the SST logs to debug deployment issues:  
-   `pnpm logs`
+   ```bash
+   pnpm dlx sst dev --print-logs
+   ```
 
 For further assistance, refer to the project's GitHub repository or open an issue.
 
