@@ -8,7 +8,7 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 
 1. Navigate to the **Groups** page from the dashboard.
 2. Click on the **Join Group** button or link provided.
-3. Enter the **Group ID** or **Invitation Code** shared by the group owner.
+3. Enter the **Group ID** shared by the group owner.
 4. Confirm your action, and you will be added to the group.  
    - Once joined, you can view group details, active tasks, and members.  
 ![1733552263526](image/Group-Member-Actions/1733552263526.png)
