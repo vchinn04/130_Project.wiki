@@ -31,7 +31,7 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 
 ### **Create a New Group (Become an Owner)**
 
-Members can also create their own groups and become owners. See [Group Owner Actions](./Group-Owner-Actions.md) for detailed instructions on creating and managing groups.  
+1. Members can also create their own groups and become owners. See [Group Owner Actions](./Group-Owner-Actions.md) for detailed instructions on creating and managing groups.  
 ![1733552023960](image/Group-Member-Actions/1733552023960.png)
 ![1733552036418](image/Group-Member-Actions/1733552036418.png)
 ---
