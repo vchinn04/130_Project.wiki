@@ -55,3 +55,7 @@ Prompts are used to gather team preferences, opinions, or specific task-related 
 - Respond to prompts accurately to ensure effective collaboration.
 
 For detailed actions a group owner can perform, refer to the [Group Owner Actions](./Group-Owner-Actions.md) page.
+
+**[Last: Sign up and Sign in](./Sign-up-and-Sign-in.md)**
+
+**[Next: Group Owner Actions](./Group-Owner-Actions.md)**

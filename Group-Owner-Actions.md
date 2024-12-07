@@ -40,3 +40,7 @@ Group owners can use the AI-powered team generation feature to organize members 
 - Be mindful when removing members or making structural changes, as this affects the group dynamic.
 
 For general member actions, refer to the [Group Member Actions](./Group-Member-Actions.md) page.
+
+**[Last: Group Member Actions](./Group-Member-Actions.md)**
+
+**[Next: Other Notes](./Other-Notes.md)**

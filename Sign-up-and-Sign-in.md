@@ -46,3 +46,7 @@ Ensure that your provider account is active and has not been restricted. You may
 
 - **Other Problems?**  
 For persistent issues, refer to the project’s GitHub repository or raise an issue for further assistance.
+
+**[Last: Setup and Installation](./Setup-and-Installation.md)**
+
+**[Next: Group Member Actions](./Group-Member-Actions.md)**

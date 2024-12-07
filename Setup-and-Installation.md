@@ -92,3 +92,7 @@ For further assistance, refer to the project's GitHub repository or open an issu
 - [SST Documentation](https://docs.sst.dev/)
 - [AWS CLI Configuration Guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html)
 - [pnpm Documentation](https://pnpm.io/)
+
+**[Last: Home](./Home.md)**
+
+**[Next: Sign up and Sign in](./Sign-up-and-Sign-in.md)**
