@@ -8,7 +8,7 @@ Users can create a Match.AI account through a simple sign-up flow powered by Cle
 
 1. **Navigate to the Sign-Up Page**  
    Visit the Match.AI homepage and select **Sign Up** from the navigation menu or the prompt at the bottom of the sign-in widget.
-[![splash page](images/splash.jpg)]
+[![splash page](image/Sign-up-and-Sign-in/splash.jpg)]
 2. **Choose Your Sign-Up Method**  
    On the sign-up screen, users are presented with multiple options:  
    - **Third-Party Provider** (e.g., Google, GitHub)  
@@ -18,21 +18,21 @@ Users can create a Match.AI account through a simple sign-up flow powered by Cle
 3. **Third-Party Sign-Up**  
 - Click the provider button (e.g., **Sign up with Google** or **Sign up with GitHub**).  
 - Follow the provider’s prompts to grant access and complete the authentication process.  
-[![clerk](images/clerk.jpg)]
+[![clerk](image/Sign-up-and-Sign-in/clerk.jpg)]
 
 4. **Email Sign-Up**  
 
 - Enter your email address in the provided field.  
 - Create a secure password following any displayed password guidelines.  
 - Click **Continue** to proceed.  
-[![clerk2](images/clerk2.jpg)]
+[![clerk2](image/Sign-up-and-Sign-in/clerk2.jpg)]
 
  
 
 5. **Managing Account Details**  
 After verification, you will have access to the Match.AI dashboard where you can manage your account details. Additionally, you can update your preferences, join or create groups, and explore the various features offered by the platform.  
 
-[![clerk3](images/clerk3.jpg)]
+[![clerk3](image/Sign-up-and-Sign-in/clerk3.jpg)]
 
 ---
 
