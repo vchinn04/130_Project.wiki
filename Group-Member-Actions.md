@@ -32,6 +32,8 @@ As a member of Match.AI, you can interact with groups, participate in discussion
 
 1. Members can also create their own groups and become owners. See [Group Owner Actions](./Group-Owner-Actions.md) for detailed instructions on creating and managing groups.  
 ![1733552036418](image/Group-Member-Actions/1733552036418.png)
+2. Once an owner a crown will appear next your account int the member's sidebar
+![1733552712751](image/Group-Member-Actions/1733552712751.png)
 ---
 
 ### **Answer Prompts**
