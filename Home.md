@@ -8,16 +8,16 @@ Match.AI leverages AI to match users into teams based on preferences, goals, and
 
 ### Documentation Overview
 
-- [**Setup and Installation**](./Setup-and-Installation.md): Step-by-step instructions for installing and configuring Match.AI.
-- [**Sign up and Sign in**](./Sign-up-and-Sign-in.md): Guidance for creating and accessing your Match.AI account.
-- [**Group Member Actions**](./Group-Member-Actions.md): Details on what members can do within a group.
-- [**Group Owner Actions**](./Group-Owner-Actions.md): Instructions for managing groups and team preferences.
-- [**Other Notes**](./Other-Notes.md): Additional information, limitations, and future enhancements.
+- [**Setup and Installation**](./1.-Setup-and-Installation.md): Step-by-step instructions for installing and configuring Match.AI.
+- [**Sign up and Sign in**](./2.-Sign-up-and-Sign-in.md): Guidance for creating and accessing your Match.AI account.
+- [**Group Member Actions**](./3.-Group-Member-Actions.md): Details on what members can do within a group.
+- [**Group Owner Actions**](./4.-Group-Owner-Actions.md): Instructions for managing groups and team preferences.
+- [**Other Notes**](./5.-Other-Notes.md): Additional information, limitations, and future enhancements.
 
 ### Getting Started
 
-To begin, follow the [Setup and Installation](./Setup-and-Installation.md) guide. Once the application is up and running, users can [sign up or log in](./Sign-up-and-Sign-in.md) to start creating or joining groups.
+To begin, follow the [Setup and Installation](./1.-Setup-and-Installation.md) guide. Once the application is up and running, users can [sign up or log in](./2.-Sign-up-and-Sign-in.md) to start creating or joining groups.
 
-For troubleshooting or further support, please refer to the [Other Notes](./Other-Notes.md) section or raise an issue in the repository.
+For troubleshooting or further support, please refer to the [Other Notes](./5.-Other-Notes.md) section or raise an issue in the repository.
 
-**[Next: Setup and Installation](./Setup-and-Installation)**
+**[Next: Setup and Installation](./1.-Setup-and-Installation)**
