@@ -1,46 +1,48 @@
-# Sign up and Sign in
+# Sign Up Process
 
-### Sign-Up Process
-
-1. Navigate to the Match.AI homepage.
-2. Click the **Sign Up** button.
-3. Choose one of the following options:
-   - **Email**: Enter your email address and create a password.
-   - **Third-Party Provider**: Use Google, GitHub, or other linked accounts.
-4. Complete the verification process:
-   - If signing up with email, check your inbox for a verification email and follow the link provided.
-   - For third-party providers, follow the provider’s authentication steps.
-5. After successful verification, your account will be created, and you will be redirected to your dashboard.
+Users can create a Match.AI account through a simple sign-up flow powered by Clerk. The platform supports multiple sign-up methods, including email/password and third-party authentication providers such as GitHub and Google.
 
 ---
 
-### Sign-In Process
+### How to Sign Up
 
-1. Navigate to the Match.AI homepage.
-2. Click the **Sign In** button.
-3. Choose one of the following methods:
-   - **Email**: Enter your registered email and password.
-   - **Third-Party Provider**: Select the linked account you previously used to sign up.
-4. Upon successful authentication, you will be redirected to your dashboard.
+1. **Navigate to the Sign-Up Page**  
+   Visit the Match.AI homepage and select **Sign Up** from the navigation menu or the prompt at the bottom of the sign-in widget.
+[![splash page](images/splash.jpg)]
+2. **Choose Your Sign-Up Method**  
+   On the sign-up screen, users are presented with multiple options:  
+   - **Third-Party Provider** (e.g., Google, GitHub)  
+   - **Email Address**  
+   
+
+3. **Third-Party Sign-Up**  
+- Click the provider button (e.g., **Sign up with Google** or **Sign up with GitHub**).  
+- Follow the provider’s prompts to grant access and complete the authentication process.  
+[![clerk](images/clerk.jpg)]
+
+4. **Email Sign-Up**  
+
+- Enter your email address in the provided field.  
+- Create a secure password following any displayed password guidelines.  
+- Click **Continue** to proceed.  
+[![clerk2](images/clerk2.jpg)]
+
+ 
+
+5. **Managing Account Details**  
+After verification, you will have access to the Match.AI dashboard where you can manage your account details. Additionally, you can update your preferences, join or create groups, and explore the various features offered by the platform.  
+
+[![clerk3](images/clerk3.jpg)]
 
 ---
 
-### Troubleshooting
+### Troubleshooting & Support
 
-- **Forgot Password**:  
-  - On the Sign-In page, click **Forgot Password**.
-  - Enter your registered email to receive a password reset link.
-  - Follow the link to set a new password.
+- **Did Not Receive Verification Email?**  
+Check your spam or junk folder. If still not found, request a new verification email through the sign-up interface or contact support.
 
-- **Account Issues**:  
-  - Ensure your email is verified if encountering sign-in issues.
-  - If using a third-party account, ensure the provider account is active and correctly linked to Match.AI.
+- **Issues with Third-Party Providers?**  
+Ensure that your provider account is active and has not been restricted. You may need to adjust permissions or reauthenticate.
 
-- For persistent issues, contact support or open an issue in the GitHub repository.
-
----
-
-### Notes on Security
-
-- User credentials are securely managed using the **Clerk** authentication platform.
-- Two-factor authentication (2FA) is recommended for enhanced security if supported by your third-party provider.
+- **Other Problems?**  
+For persistent issues, refer to the project’s GitHub repository or raise an issue for further assistance.
